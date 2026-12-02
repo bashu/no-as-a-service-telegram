@@ -27,7 +27,10 @@ def register(application: Application) -> None:
             MessageHandler(
                 (filters.UpdateType.MESSAGE & HUMAN & ~filters.COMMAND)
                 & filters.ChatType.GROUPS
-                & filters.Entity(MessageEntity.MENTION),
+                & (
+                    filters.Entity(MessageEntity.MENTION)
+                    | filters.CaptionEntity(MessageEntity.MENTION)
+                ),
                 mention_callback,
             ),
         ]
