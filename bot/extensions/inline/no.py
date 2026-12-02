@@ -3,7 +3,7 @@ import random
 from telegram import InlineQueryResultArticle, InputTextMessageContent, Update
 from telegram.ext import ContextTypes
 
-from bot import REASONS
+from ...reasons import REASONS
 
 # How many reasons to offer above the keyboard
 CHOICES = 3

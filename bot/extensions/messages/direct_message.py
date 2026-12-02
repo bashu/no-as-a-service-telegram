@@ -3,7 +3,7 @@ import random
 from telegram import Update
 from telegram.ext import ContextTypes
 
-from bot import REASONS
+from ...reasons import REASONS
 
 
 async def direct_message_callback(

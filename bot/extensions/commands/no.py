@@ -3,7 +3,7 @@ import random
 from telegram import Update
 from telegram.ext import ContextTypes
 
-from bot import REASONS
+from ...reasons import REASONS
 
 
 async def no_callback(update: Update, context: ContextTypes.DEFAULT_TYPE) -> None:

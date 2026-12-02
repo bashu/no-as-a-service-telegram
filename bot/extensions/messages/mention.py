@@ -3,7 +3,7 @@ import random
 from telegram import MessageEntity, Update
 from telegram.ext import ContextTypes
 
-from bot import REASONS
+from ...reasons import REASONS
 
 
 async def mention_callback(update: Update, context: ContextTypes.DEFAULT_TYPE) -> None:
